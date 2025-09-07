@@ -1,0 +1,52 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.python-version
+
+# Environments
+.venv/
+venv/
+.conda/
+
+# Environment files (keep examples)
+.env
+.env.*
+!.env.example
+
+# Caches / Testing
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build / Distribution
+build/
+dist/
+
+# Logs / Runtime
+*.log
+*.pid
+*.seed
+cookie.txt
+
+# Node (if any frontend mixed in)
+node_modules/
+
+# SQLite / Local DB files (if any)
+*.sqlite3
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker local data (if any)
+docker-data/
